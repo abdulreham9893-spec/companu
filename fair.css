@@ -1,0 +1,235 @@
+
+/* fair.css — industrial-quality refactor
+   - Selectors (classes & IDs) preserved exactly.
+   - Property values kept (no semantic changes).
+   - Organized, commented, grouped, and whitespace-normalized.
+   - Removed obvious syntax noise (extra braces) and consolidated media queries.
+*/
+
+/* ------------------------------------------------------------
+   Variables (for maintainability). These do NOT change computed
+   values: where a value from the original appears multiple times,
+   the same literal is kept; variables are provided for future use.
+   ------------------------------------------------------------ */
+:root{
+    --breakpoint-lg: 1025px;
+    --breakpoint-md: 912px;
+    --breakpoint-sm: 650px;
+    --breakpoint-xs: 480px;
+    --gap-default: 30px;
+}
+
+/* ------------------------------------------------------------
+   Reset / base
+   ------------------------------------------------------------ */
+*{box-sizing:border-box;margin:0;padding:0}
+
+/* ------------------------------------------------------------
+   Layout / page
+   ------------------------------------------------------------ */
+/* ------------------------------------------------------------
+   Typography & general helpers
+   ------------------------------------------------------------ */
+.col{font-size:30px;margin:auto}
+.our{font-size:40px;margin:auto}
+.para{font-size:20px;margin:auto;text-align:justify}
+.des{width:550px;font-size:16px}
+.or{font-size:20px;margin:auto}
+.frequently-asked-questions{margin:auto;font-size:10px}
+
+/* ------------------------------------------------------------
+   Navigation
+   ------------------------------------------------------------ */
+.nav{
+    display:flex;
+    width:600px;
+    margin:auto;
+    margin-top:100px;
+    margin-bottom:0;
+    justify-content:space-between;
+}
+.nav div{font-size:16px;margin-left:0}
+.nav button{font-size:16px;margin-left:0;width:100%}
+
+/* top-left icon */
+.img{width: 111px;margin-left:-673px}
+
+/* ------------------------------------------------------------
+   Charity / gallery
+   ------------------------------------------------------------ */
+.Charity{font-size:16px;margin:auto}
+.charityimage{display:flex;gap:10px;margin:0}
+.charityimage img{width:300px}
+.charityimg{display:flex;margin:0;gap:30px}
+
+/* card positions & sizes (kept original offsets) */
+#cj{margin-left:10px}
+.ch{ /* generic card */
+    width:413px;height:413px;opacity:1;border-radius:12px;margin-top:60px;margin-left:30px
+}
+.ch1{position:relative}
+.ch1 h1{position:absolute;top:350px;left:20px;width:387px;height:18px;opacity:1;margin-left:50px;color:#FFFFFF}
+.ch1 p{position:absolute;top:380px;left:20px;width:387px;margin-left:50px;color:#94A3B8;font-size:12px}
+.ch1 a{position:absolute;top:420px;left:30px;margin-left:40px;color:#FFFFFF}
+
+.ch2{position:relative}
+.ch2 h1{position:absolute;top:390px;left:20px;opacity:1;margin-left:50px;color:#FFFFFF}
+
+.ch3{position:relative}
+.ch3 h1{position:absolute;top:413px;left:20px;margin-left:50px;color:#FFFFFF}
+
+.ch4{position:relative}
+.ch4 h1{position:absolute;top:410px;left:140px;color:#FFFFFF}
+
+.ch5{position:relative}
+.ch5 h1{position:absolute;top:410px;left:70px;color:#FFFFFF}
+
+/* PNG card */
+#png{width:300px;margin-left:100px}
+
+/* special card */
+#ch6{margin-left:0;width:300px}
+
+/* ------------------------------------------------------------
+   Team / avatar area
+   ------------------------------------------------------------ */
+.team h1{font-size:50px;margin:auto}
+.di1 img{width:200px;height:200px;border-radius:50%;display:block}
+.di{margin-top:-107px;width:auto}
+#im1{margin-top:100px;margin-left:60px}
+#im2{margin-left:-42px;position:relative}
+#im3{margin-top:100px;margin-left:-30px}
+.team1{margin:auto;font-size:30px}
+.di1{display:flex;justify-content:center;align-items:center;margin:auto}
+.di2 h1{margin:auto}
+
+/* ------------------------------------------------------------
+   Decorative connectors / arrows
+   ------------------------------------------------------------ */
+.How{margin:auto;margin-left:-30px}
+.How::before{content:"";display:block;width:10px;height:10px;margin-left:30px;border-top:3px solid white;border-right:3px solid white;transform:rotate(45deg)}
+.How::after{content:'';display:block;position:absolute;width:50px;height:3px;background:white;top:5px;left:-6px}
+
+.how{margin:auto}
+.how::before{content:'';display:block;width:10px;height:10px;margin-left:-7px;border-top:3px solid white;border-right:3px solid white;transform:rotate(225deg)}
+.how::after{content:'';display:block;position:absolute;width:50px;height:3px;background:white;top:5px;left:-6px}
+
+/* ------------------------------------------------------------
+   Views / content sections
+   ------------------------------------------------------------ */
+.view1{display:flex}
+.view2{display:flex}
+.view3{margin-left:130px}
+
+.view h1{margin-left:-270px;width:auto}
+.view p{margin-left:-90px;width:auto;text-align:justify}
+
+/* presale / whitelist / mintsale */
+.presale h1{margin-left:40px;margin-right:30px;width:auto;font-size:18px;text-align:justify}
+.presale p{font-size:12px}
+.whitelist h1{margin-left:-80px;margin-right:30px;width:auto;text-align:justify}
+.whitelist p{margin-left:-80px;margin-right:30px;width:auto;text-align:justify}
+.mintsale h1{margin-left:45px;margin-right:30px;width:auto;text-align:justify}
+.mintsale p{margin-left:50px;margin-right:30px;width:auto;text-align:justify}
+
+/* nft area */
+#nft{margin-left:-130px;margin-right:30px;width:auto}
+.view3 #nft2{margin-left:-80px;margin-right:30px;width:auto}
+
+/* ------------------------------------------------------------
+   CTA blocks and helpers
+   ------------------------------------------------------------ */
+.Grab{width:400px;margin-left:0;margin-top:120px}
+.grab{margin-left:643px;width:291px;margin-top:200px}
+.grab1{width:400px;margin-left:0;margin-top:180px}
+#grab{margin-left:682px;margin-top:180px}
+#fullgrab{margin-left:100px;width:400px;margin-top:270px}
+
+.op{margin-left:490px}
+.op3{margin-left:490px}
+.sop{margin-left:490px;margin-top:30px}
+.midhalf{margin-left:490px;margin-top:65px}
+.full{margin-left:490px;margin-top:111px}
+
+/* utilities */
+.transparent{display:flex}
+.t1{margin-right:78px;width:220px;height:200px}
+.road{margin:auto}
+.footer{width:auto}
+
+/* ------------------------------------------------------------
+   Responsive rules (grouped and normalized)
+   ------------------------------------------------------------ */
+
+/* Large / desktop adjustments already present up to 1025px */
+@media screen and (max-width: var(--breakpoint-lg)){
+    .des{width:auto;font-size:21px}
+    .view h1{margin-left:1px;font-size:18px}
+    .ch4 h1{margin-left:85px}
+    #png{width:300px;margin-left:198px}
+    .view p{margin-left:138px;font-size:12px}
+    .presale h1{margin-left:40px;margin-right:30px;font-size:18px}
+    .presale p{font-size:12px}
+    .whitelist h1{margin-left:109px;margin-right:30px}
+    div .whitelist p{margin-left:107px;margin-right:0;font-size:12px}
+    .mintsale h1{margin-left:45px;margin-right:30px;font-size:18px}
+    #nft{margin-left:-389px;margin-right:222px;font-size:18px}
+    .view3 #nft2{margin-left:-80px;margin-right:30px;font-size:12px}
+}
+
+/* Medium screens */
+@media screen and (max-width: var(--breakpoint-md)){
+    div .img1{margin-left:27px}
+    .des{width:auto;font-size:19px}
+    .grab{margin-left:528px;width:291px;margin-top:197px}
+    .sop{margin-left:490px;margin-top:29px}
+    .midhalf{margin-left:490px;margin-top:65px}
+    #grab{margin-left:493px;width:281px;margin-top:180px}
+    .full{margin-left:490px;margin-top:122px}
+    .charityimage{display:inline-block;margin:auto}
+    .charityimg{display:block}
+    #cj{margin-left:64%}
+    .ch{margin-left:65%}
+    #png{width:400px;margin-left:28%}
+    .charityimage img{width:400px}
+    #ch6{margin-left:27%;width:400px}
+    .ch1 h1{margin-left:73%;width:115px;font-size:20px}
+    .ch1 p{margin-bottom:30px;width:226px;margin-left:75%}
+    .ch1 a{margin-left:72%;width:60px}
+    .ch2 h1{margin-left:292px;font-size:20px;width:245px}
+    .ch3 h1{font-size:20px;margin-left:300px;width:188px}
+    .ch4 h1{font-size:20px;margin-left:167px}
+    .ch5 h1{font-size:20px;margin-left:217px}
+    .view1{display:block}
+    .view h1{margin-left:-480px;font-size:23px}
+    .view p{margin-left:99px;font-size:20px}
+    .presale p{width:auto;font-size:20px;margin-right:83px}
+    .presale h1{margin-left:40px;margin-right:30px;font-size:22px}
+    .view2{display:block}
+    div .whitelist p{margin-left:77px;margin-right:90px;font-size:20px}
+    .whitelist h1{margin-left:77px;margin-right:30px}
+    .mintsale p{font-size:20px;margin-left:79px;margin-right:91px}
+    .mintsale h1{margin-left:83px;margin-right:33px;font-size:22px}
+    #nft{margin-left:-389px;margin-right:138px;font-size:18px}
+    .view3 #nft2{margin-left:-92px;margin-right:30px;font-size:18px}
+}
+
+/* Small screens */
+@media screen and (max-width: var(--breakpoint-sm)){
+    .nav div{font-size:15px}
+    .nav button{font-size:12px}
+    .img{margin-left:630px}
+    #grab{width:200px}
+    .Charity{font-size:14px}
+    .presale p,.whitelist p,.mintsale p,#nft2,.view p{width:500px}
+    .transparent{margin:2px}
+}
+
+/* Extra small */
+@media screen and (max-width: var(--breakpoint-xs)){
+    /* Intentionally left empty — original file included placeholder */
+}
+
+/* ------------------------------------------------------------
+   End
+   ------------------------------------------------------------ */

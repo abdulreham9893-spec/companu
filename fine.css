@@ -1,0 +1,108 @@
+/* =========================================================
+   Root Variables
+   ========================================================= */
+:root {
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --font-sm: 14px;
+    --font-md: 18px;
+    --font-lg: 21px;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+
+    --max-content-width: 1200px;
+}
+
+/* =========================================================
+   Base Styles
+   ========================================================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-black);
+}
+
+/* =========================================================
+   Components
+   ========================================================= */
+
+/* NFT Title / Heading */
+#nft {
+    font-size: var(--font-lg);
+    font-weight: 600;
+}
+
+/* Character / Box Component */
+.ch {
+    width: 396px;
+    max-width: 100%; /* responsive */
+}
+
+/* Image Wrapper (Flexible + Responsive) */
+.im {
+    max-width: 210px;
+    gap: var(--space-xs);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Mint Sale Paragraphs */
+.mintsale p {
+    width: auto;
+    font-size: var(--font-sm);
+    line-height: 1.4;
+}
+
+/* T1 (typography/spacing utility) */
+.t1 {
+    margin-right: 48px;
+}
+
+/* =========================================================
+   Layout Helpers
+   ========================================================= */
+
+.container {
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+}
+
+/* =========================================================
+   Responsive Adjustments
+   ========================================================= */
+
+@media (max-width: 768px) {
+    .ch {
+        width: 100%;
+    }
+
+    .im {
+        max-width: 150px;
+    }
+
+    #nft {
+        font-size: var(--font-md);
+    }
+
+    .t1 {
+        margin-right: var(--space-md);
+    }
+}
+
+@media (max-width: 480px) {
+    #nft {
+        font-size: var(--font-sm);
+    }
+
+    .im {
+        max-width: 120px;
+        gap: var(--space-xs);
+    }
+}
